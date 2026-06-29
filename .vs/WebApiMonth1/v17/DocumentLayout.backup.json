@@ -1,0 +1,299 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\webapimonth1.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\webapimonth1.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\services\\jwtsercive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\services\\jwtsercive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\webapimonth1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\webapimonth1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\repositories\\users\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\repositories\\users\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\repositories\\users\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\repositories\\users\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\migrations\\20260626121419_initdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\migrations\\20260626121419_initdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\applcationdbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\applcationdbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|d:\\code\\newjob\\cs\\webapimonth1\\webapimonth1\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A1F39CD-2F79-434A-BCB0-CB13035F583E}|WebApiMonth1\\WebApiMonth1.csproj|solutionrelative:webapimonth1\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 95,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "WebApiMonth1\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Controllers\\UserController.cs",
+              "RelativeToolTip": "WebApiMonth1\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAqwCwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T14:05:41.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebApiMonth1.http",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\WebApiMonth1.http",
+              "RelativeDocumentMoniker": "WebApiMonth1\\WebApiMonth1.http",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\WebApiMonth1.http",
+              "RelativeToolTip": "WebApiMonth1\\WebApiMonth1.http",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwBoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-26T10:39:20.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JwtSercive.cs",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Services\\JwtSercive.cs",
+              "RelativeDocumentMoniker": "WebApiMonth1\\Services\\JwtSercive.cs",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Services\\JwtSercive.cs",
+              "RelativeToolTip": "WebApiMonth1\\Services\\JwtSercive.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T06:46:03.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "WebApiMonth1\\DTOs\\LoginDto.cs",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "WebApiMonth1\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T14:25:57.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Repositories\\Users\\UserRepository.cs",
+              "RelativeDocumentMoniker": "WebApiMonth1\\Repositories\\Users\\UserRepository.cs",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Repositories\\Users\\UserRepository.cs",
+              "RelativeToolTip": "WebApiMonth1\\Repositories\\Users\\UserRepository.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAswDEAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T13:55:18.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Repositories\\Users\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "WebApiMonth1\\Repositories\\Users\\IUserRepository.cs",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Repositories\\Users\\IUserRepository.cs",
+              "RelativeToolTip": "WebApiMonth1\\Repositories\\Users\\IUserRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T13:51:11.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApiMonth1\\Program.cs",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Program.cs",
+              "RelativeToolTip": "WebApiMonth1\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAwDgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T12:07:06.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebApiMonth1.csproj",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\WebApiMonth1.csproj",
+              "RelativeDocumentMoniker": "WebApiMonth1\\WebApiMonth1.csproj",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\WebApiMonth1.csproj",
+              "RelativeToolTip": "WebApiMonth1\\WebApiMonth1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-26T11:11:06.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebApiMonth1\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebApiMonth1\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T10:38:29.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApiMonth1\\appsettings.json",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\appsettings.json",
+              "RelativeToolTip": "WebApiMonth1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-26T12:13:30.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "WebApiMonth1\\DTOs\\RegisterDto.cs",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "WebApiMonth1\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T14:42:16.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260626121419_initData.cs",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Migrations\\20260626121419_initData.cs",
+              "RelativeDocumentMoniker": "WebApiMonth1\\Migrations\\20260626121419_initData.cs",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Migrations\\20260626121419_initData.cs",
+              "RelativeToolTip": "WebApiMonth1\\Migrations\\20260626121419_initData.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T12:14:55.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\ApplcationDbContext\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebApiMonth1\\ApplcationDbContext\\AppDbContext.cs",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\ApplcationDbContext\\AppDbContext.cs",
+              "RelativeToolTip": "WebApiMonth1\\ApplcationDbContext\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T11:01:46.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Models\\User.cs",
+              "RelativeDocumentMoniker": "WebApiMonth1\\Models\\User.cs",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\Models\\User.cs",
+              "RelativeToolTip": "WebApiMonth1\\Models\\User.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T10:59:57.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebApiMonth1\\WeatherForecast.cs",
+              "ToolTip": "D:\\code\\NewJob\\Cs\\WebApiMonth1\\WebApiMonth1\\WeatherForecast.cs",
+              "RelativeToolTip": "WebApiMonth1\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T10:37:17.198Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 47,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

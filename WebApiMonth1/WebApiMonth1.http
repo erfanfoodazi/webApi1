@@ -1,0 +1,30 @@
+@WebApiMonth1_HostAddress = http://localhost:5175
+@jwt_token = <copy_from_login_response>
+
+GET {{WebApiMonth1_HostAddress}}/api/v1/weatherforecast
+Accept: application/json
+
+###
+POST {{WebApiMonth1_HostAddress}}/api/v1/user/register
+Content-Type: application/json
+
+{
+    "name": "Erfan",
+    "userName": "erfanfoo8526",
+    "email": "efoodazi@gmail.com",
+    "password": "erfanf8526"
+}
+###
+POST {{WebApiMonth1_HostAddress}}/api/v1/user/login
+Content-Type: application/json
+
+{
+    "userName": "erfanfoo8526",
+    "password": "erfanf8526"
+}
+
+###
+GET {{WetbApiMonth1_HostAddress}}/api/v1/user/profile
+Accept: application/json
+Cookie: jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwibmFtZSI6IkVyZmFuIiwiZXhwIjoxNzgyNzY2MTMyLCJpc3MiOiJNeUFwcCIsImF1ZCI6Ik15VXNlcnMifQ.jWuxO2vd2bRDRlpK7vpR-zUReNm1YhPYL6rWmc7itek
+###
